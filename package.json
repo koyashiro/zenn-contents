@@ -10,6 +10,6 @@
   },
   "privatee": true,
   "volta": {
-    "node": "24.24.0"
+    "node": "26.15.0"
   }
 }
